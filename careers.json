@@ -1,0 +1,290 @@
+[
+  {
+    "id": "data_scientist",
+    "title": "Data Scientist",
+    "tags": ["coding", "math", "analytics", "research"],
+    "education": ["B.Sc Data Science", "B.Tech Computer Science", "M.Sc Statistics"],
+    "skills": ["Python", "Statistics", "Machine Learning", "Data Visualization"],
+    "description": "Extracts insights from data and builds predictive models."
+  },
+  {
+    "id": "software_engineer",
+    "title": "Software Engineer",
+    "tags": ["coding", "problem-solving", "algorithms"],
+    "education": ["B.Tech Computer Science", "B.E IT"],
+    "skills": ["JavaScript", "Data Structures", "System Design", "Version Control"],
+    "description": "Designs and builds software applications and systems."
+  },
+  {
+    "id": "graphic_designer",
+    "title": "Graphic Designer",
+    "tags": ["design", "creativity", "visual"],
+    "education": ["B.Des", "Diploma in Graphic Design"],
+    "skills": ["Adobe Suite", "Typography", "Creativity"],
+    "description": "Creates visual content for print and digital media."
+  },
+  {
+    "id": "business_analyst",
+    "title": "Business Analyst",
+    "tags": ["business", "communication", "analytics"],
+    "education": ["BBA", "B.Com", "MBA"],
+    "skills": ["Data Analysis", "Communication", "Process Modeling"],
+    "description": "Bridges business needs and technical solutions."
+  },
+  {
+    "id": "civil_engineer",
+    "title": "Civil Engineer",
+    "tags": ["design", "math", "problem-solving"],
+    "education": ["B.Tech Civil Engineering", "Diploma Civil"],
+    "skills": ["AutoCAD", "Structural Design", "Project Management"],
+    "description": "Designs, builds, and maintains infrastructure projects."
+  },
+  {
+    "id": "mechanical_engineer",
+    "title": "Mechanical Engineer",
+    "tags": ["math", "problem-solving", "design"],
+    "education": ["B.Tech Mechanical Engineering"],
+    "skills": ["CAD", "Thermodynamics", "Robotics"],
+    "description": "Develops machines, engines, and mechanical systems."
+  },
+  {
+    "id": "doctor",
+    "title": "Doctor",
+    "tags": ["science", "research", "healthcare"],
+    "education": ["MBBS", "MD", "Specializations"],
+    "skills": ["Medical Knowledge", "Diagnosis", "Patient Care"],
+    "description": "Treats illnesses and promotes health and well-being."
+  },
+  {
+    "id": "nurse",
+    "title": "Nurse",
+    "tags": ["healthcare", "communication", "teamwork"],
+    "education": ["B.Sc Nursing", "Diploma Nursing"],
+    "skills": ["Patient Care", "Medical Knowledge", "Compassion"],
+    "description": "Provides essential healthcare support to patients."
+  },
+  {
+    "id": "teacher",
+    "title": "Teacher",
+    "tags": ["education", "communication", "leadership"],
+    "education": ["B.Ed", "M.Ed"],
+    "skills": ["Teaching", "Mentoring", "Classroom Management"],
+    "description": "Educates and guides students in various subjects."
+  },
+  {
+    "id": "lawyer",
+    "title": "Lawyer",
+    "tags": ["communication", "research", "business"],
+    "education": ["LLB", "LLM"],
+    "skills": ["Legal Knowledge", "Critical Thinking", "Negotiation"],
+    "description": "Advises clients and represents them in legal matters."
+  },
+  {
+    "id": "chartered_accountant",
+    "title": "Chartered Accountant",
+    "tags": ["business", "math", "analytics"],
+    "education": ["CA", "B.Com"],
+    "skills": ["Accounting", "Auditing", "Taxation"],
+    "description": "Handles financial records, audits, and tax compliance."
+  },
+  {
+    "id": "entrepreneur",
+    "title": "Entrepreneur",
+    "tags": ["business", "leadership", "creativity"],
+    "education": ["Any background"],
+    "skills": ["Management", "Innovation", "Risk-taking"],
+    "description": "Builds and manages new businesses or startups."
+  },
+  {
+    "id": "uiux_designer",
+    "title": "UI/UX Designer",
+    "tags": ["design", "creativity", "visual"],
+    "education": ["B.Des", "Diploma UI/UX"],
+    "skills": ["Wireframing", "Prototyping", "User Research"],
+    "description": "Designs user interfaces and improves user experience."
+  },
+  {
+    "id": "web_developer",
+    "title": "Web Developer",
+    "tags": ["coding", "design", "problem-solving"],
+    "education": ["B.Tech CS", "Diploma Web Dev"],
+    "skills": ["HTML", "CSS", "JavaScript", "React"],
+    "description": "Builds websites and web applications."
+  },
+  {
+    "id": "mobile_app_developer",
+    "title": "Mobile App Developer",
+    "tags": ["coding", "problem-solving"],
+    "education": ["B.Tech CS", "Diploma Mobile Dev"],
+    "skills": ["Kotlin", "Swift", "Flutter"],
+    "description": "Creates apps for Android and iOS platforms."
+  },
+  {
+    "id": "ai_engineer",
+    "title": "AI Engineer",
+    "tags": ["coding", "math", "research"],
+    "education": ["B.Tech AI/ML", "M.Tech AI"],
+    "skills": ["Python", "Deep Learning", "NLP"],
+    "description": "Develops artificial intelligence solutions."
+  },
+  {
+    "id": "cybersecurity_specialist",
+    "title": "Cybersecurity Specialist",
+    "tags": ["coding", "problem-solving", "security"],
+    "education": ["B.Tech CS", "Diploma Cybersecurity"],
+    "skills": ["Networking", "Cryptography", "Risk Analysis"],
+    "description": "Protects systems and networks from cyber threats."
+  },
+  {
+    "id": "digital_marketer",
+    "title": "Digital Marketer",
+    "tags": ["business", "creativity", "communication"],
+    "education": ["BBA Marketing", "MBA"],
+    "skills": ["SEO", "Social Media Marketing", "Advertising"],
+    "description": "Promotes products and services online."
+  },
+  {
+    "id": "content_writer",
+    "title": "Content Writer",
+    "tags": ["communication", "creativity"],
+    "education": ["BA English", "Mass Communication"],
+    "skills": ["Writing", "Editing", "Research"],
+    "description": "Creates engaging written content for media."
+  },
+  {
+    "id": "photographer",
+    "title": "Photographer",
+    "tags": ["creativity", "visual", "design"],
+    "education": ["Diploma Photography"],
+    "skills": ["Photography", "Editing", "Creativity"],
+    "description": "Captures moments and creates visual content."
+  },
+  {
+    "id": "videographer",
+    "title": "Videographer",
+    "tags": ["creativity", "visual", "design"],
+    "education": ["Diploma Videography", "Mass Communication"],
+    "skills": ["Video Editing", "Cinematography", "Creativity"],
+    "description": "Produces videos for entertainment or business."
+  },
+  {
+    "id": "fashion_designer",
+    "title": "Fashion Designer",
+    "tags": ["design", "creativity", "visual"],
+    "education": ["B.Des Fashion", "Diploma Fashion"],
+    "skills": ["Fashion Design", "Creativity", "Textiles"],
+    "description": "Creates clothing and accessories."
+  },
+  {
+    "id": "chef",
+    "title": "Chef",
+    "tags": ["creativity", "business", "visual"],
+    "education": ["Hotel Management", "Diploma Culinary Arts"],
+    "skills": ["Cooking", "Menu Design", "Creativity"],
+    "description": "Prepares food and manages kitchen operations."
+  },
+  {
+    "id": "pilot",
+    "title": "Pilot",
+    "tags": ["math", "problem-solving", "science"],
+    "education": ["Commercial Pilot License"],
+    "skills": ["Navigation", "Communication", "Decision Making"],
+    "description": "Operates aircraft and ensures passenger safety."
+  },
+  {
+    "id": "astronaut",
+    "title": "Astronaut",
+    "tags": ["science", "research", "math"],
+    "education": ["B.Sc Physics", "B.Tech Aerospace", "M.Sc Space Science"],
+    "skills": ["Space Training", "Engineering", "Research"],
+    "description": "Travels to space for research and exploration."
+  },
+  {
+    "id": "biotechnologist",
+    "title": "Biotechnologist",
+    "tags": ["science", "research", "healthcare"],
+    "education": ["B.Sc Biotechnology", "M.Sc Biotechnology"],
+    "skills": ["Lab Research", "Genetics", "Analysis"],
+    "description": "Develops products using biological systems."
+  },
+  {
+    "id": "nutritionist",
+    "title": "Nutritionist",
+    "tags": ["healthcare", "research", "science"],
+    "education": ["B.Sc Nutrition", "M.Sc Nutrition"],
+    "skills": ["Diet Planning", "Health Analysis", "Research"],
+    "description": "Provides dietary advice and creates nutrition plans for health improvement."
+  },
+  {
+    "id": "physiotherapist",
+    "title": "Physiotherapist",
+    "tags": ["healthcare", "problem-solving", "teamwork"],
+    "education": ["BPT", "MPT"],
+    "skills": ["Rehabilitation", "Exercise Therapy", "Patient Care"],
+    "description": "Helps patients recover physical function and mobility."
+  },
+  {
+    "id": "speech_therapist",
+    "title": "Speech Therapist",
+    "tags": ["healthcare", "communication", "research"],
+    "education": ["B.Sc Speech Therapy", "M.Sc Speech Therapy"],
+    "skills": ["Speech Correction", "Communication Skills", "Patient Care"],
+    "description": "Works with patients to improve communication and speech disorders."
+  },
+  {
+    "id": "pharmacist",
+    "title": "Pharmacist",
+    "tags": ["healthcare", "science", "research"],
+    "education": ["B.Pharm", "M.Pharm"],
+    "skills": ["Medication Knowledge", "Patient Care", "Research"],
+    "description": "Dispenses medicines and advises on proper use."
+  },
+  {
+    "id": "dentist",
+    "title": "Dentist",
+    "tags": ["healthcare", "science", "research"],
+    "education": ["BDS", "MDS"],
+    "skills": ["Oral Care", "Diagnosis", "Patient Care"],
+    "description": "Provides oral healthcare and treats dental problems."
+  },
+  {
+    "id": "law_enforcement_officer",
+    "title": "Law Enforcement Officer",
+    "tags": ["problem-solving", "teamwork", "communication"],
+    "education": ["Any Bachelor’s", "Police Training"],
+    "skills": ["Investigation", "Law Knowledge", "Physical Fitness"],
+    "description": "Maintains law and order, protects citizens, investigates crimes."
+  },
+  {
+    "id": "judge",
+    "title": "Judge",
+    "tags": ["law", "communication", "research"],
+    "education": ["LLB", "LLM"],
+    "skills": ["Legal Analysis", "Decision Making", "Critical Thinking"],
+    "description": "Presides over court cases and delivers judgments."
+  },
+  {
+    "id": "social_worker",
+    "title": "Social Worker",
+    "tags": ["communication", "helping", "teamwork"],
+    "education": ["B.A Social Work", "M.A Social Work"],
+    "skills": ["Counseling", "Empathy", "Community Assistance"],
+    "description": "Supports individuals and communities to improve well-being."
+  },
+  {
+    "id": "psychologist",
+    "title": "Psychologist",
+    "tags": ["research", "communication", "healthcare"],
+    "education": ["B.Sc Psychology", "M.Sc Psychology", "PhD Psychology"],
+    "skills": ["Counseling", "Research", "Therapy"],
+    "description": "Studies human behavior and provides mental health support."
+  },
+  {
+    "id": "economist",
+    "title": "Economist",
+    "tags": ["analytics", "research", "math"],
+    "education": ["B.A Economics", "M.A Economics", "PhD Economics"],
+    "skills": ["Data Analysis", "Research", "Forecasting"],
+    "description": "Analyzes economic trends and advises governments or businesses."
+  }
+]

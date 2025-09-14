@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Career Guidance Portal (Offline)</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="theme-color" content="#2b6cb0" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🌟 Smart Career Guidance Portal</h1>
+      <p>Find careers that match your strengths and passions</p>
+    </header>
+
+    <main>
+      <section class="card">
+        <h2>Tell us about yourself</h2>
+        <form id="profileForm">
+
+          <!-- Interests -->
+          <label>Interests (choose any):</label>
+          <div class="checkbox-row">
+            <label><input type="checkbox" name="interest" value="coding"> Coding</label>
+            <label><input type="checkbox" name="interest" value="design"> Design</label>
+            <label><input type="checkbox" name="interest" value="business"> Business</label>
+            <label><input type="checkbox" name="interest" value="research"> Research</label>
+            <label><input type="checkbox" name="interest" value="problem-solving"> Problem Solving</label>
+            <label><input type="checkbox" name="interest" value="analytics"> Analytics</label>
+            <label><input type="checkbox" name="interest" value="healthcare"> Healthcare</label>
+            <label><input type="checkbox" name="interest" value="teaching"> Teaching</label>
+            <label><input type="checkbox" name="interest" value="marketing"> Marketing</label>
+            <label><input type="checkbox" name="interest" value="arts"> Arts</label>
+            <label><input type="checkbox" name="interest" value="sports"> Sports</label>
+            <label><input type="checkbox" name="interest" value="technology"> Technology</label>
+            <label><input type="checkbox" name="interest" value="law"> Law</label>
+            <label><input type="checkbox" name="interest" value="finance"> Finance</label>
+            <label><input type="checkbox" name="interest" value="media"> Media</label>
+          </div>
+
+          <!-- Strengths -->
+          <label>Strengths (choose any):</label>
+          <div class="checkbox-row">
+            <label><input type="checkbox" name="strength" value="math"> Math</label>
+            <label><input type="checkbox" name="strength" value="creativity"> Creativity</label>
+            <label><input type="checkbox" name="strength" value="communication"> Communication</label>
+            <label><input type="checkbox" name="strength" value="logical"> Logical</label>
+            <label><input type="checkbox" name="strength" value="visual"> Visual Thinking</label>
+            <label><input type="checkbox" name="strength" value="leadership"> Leadership</label>
+            <label><input type="checkbox" name="strength" value="teamwork"> Teamwork</label>
+            <label><input type="checkbox" name="strength" value="patience"> Patience</label>
+            <label><input type="checkbox" name="strength" value="organization"> Organization</label>
+            <label><input type="checkbox" name="strength" value="analytical"> Analytical Thinking</label>
+            <label><input type="checkbox" name="strength" value="empathy"> Empathy</label>
+            <label><input type="checkbox" name="strength" value="observation"> Observation</label>
+          </div>
+
+          <!-- Work Style -->
+          <label>Preferred Work Style:</label>
+          <select id="workStyle" name="workStyle">
+            <option value="independent">Independent</option>
+            <option value="team">Team-based</option>
+            <option value="creative">Creative/Innovative</option>
+            <option value="analytical">Analytical/Logical</option>
+            <option value="practical">Practical/Hands-on</option>
+            <option value="research">Research-Oriented</option>
+            <option value="client-facing">Client-Facing</option>
+          </select>
+
+          <!-- Personality Type -->
+          <label>Personality Type:</label>
+          <select id="personality" name="personality">
+            <option value="extrovert">Extrovert</option>
+            <option value="introvert">Introvert</option>
+            <option value="ambivert">Ambivert</option>
+            <option value="analytical">Analytical</option>
+            <option value="creative">Creative</option>
+          </select>
+
+          <!-- Education -->
+          <label for="background">Education background:</label>
+          <select id="background" name="background">
+            <option value="science">Science</option>
+            <option value="commerce">Commerce</option>
+            <option value="arts">Arts</option>
+            <option value="vocational">Vocational</option>
+            <option value="law">Law</option>
+            <option value="engineering">Engineering</option>
+            <option value="medical">Medical</option>
+            <option value="technology">Technology</option>
+            <option value="other">Other</option>
+          </select>
+
+          <!-- Skills -->
+          <label>Technical/Practical Skills (choose any):</label>
+          <div class="checkbox-row">
+            <label><input type="checkbox" name="skills" value="programming"> Programming</label>
+            <label><input type="checkbox" name="skills" value="writing"> Writing</label>
+            <label><input type="checkbox" name="skills" value="drawing"> Drawing</label>
+            <label><input type="checkbox" name="skills" value="public-speaking"> Public Speaking</label>
+            <label><input type="checkbox" name="skills" value="data-analysis"> Data Analysis</label>
+            <label><input type="checkbox" name="skills" value="project-management"> Project Management</label>
+            <label><input type="checkbox" name="skills" value="finance"> Finance</label>
+            <label><input type="checkbox" name="skills" value="mechanical"> Mechanical Skills</label>
+            <label><input type="checkbox" name="skills" value="design"> Design/Graphics</label>
+            <label><input type="checkbox" name="skills" value="teaching"> Teaching</label>
+            <label><input type="checkbox" name="skills" value="research"> Research</label>
+            <label><input type="checkbox" name="skills" value="healthcare"> Healthcare/Medical</label>
+          </div>
+
+          <!-- Goals -->
+          <label>Career Goals:</label>
+          <select id="goals" name="goals">
+            <option value="high-income">High Income</option>
+            <option value="stability">Job Stability</option>
+            <option value="innovation">Innovation/Creativity</option>
+            <option value="helping">Helping Society</option>
+            <option value="leadership">Leadership</option>
+            <option value="research">Research Excellence</option>
+            <option value="freedom">Flexibility/Freedom</option>
+          </select>
+
+          <div class="actions">
+            <button type="submit">✨ Get Suggestions</button>
+            <button id="downloadBtn" type="button">📥 Download PDF</button>
+          </div>
+        </form>
+      </section>
+
+      <section id="results" class="card">
+        <h2>🎯 Suggested Careers</h2>
+        <div id="suggestions">Fill the form and click "Get Suggestions".</div>
+      </section>
+    </main>
+
+    <footer>
+      <small>⚡ Works offline after first load (PWA-ready).</small>
+    </footer>
+  </div>
+
+  <!-- jsPDF CDN for PDF download -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+  <script src="app.js"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('sw.js').catch(console.error);
+    }
+  </script>
+</body>
+</html>
